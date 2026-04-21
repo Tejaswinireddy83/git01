@@ -1,5 +1,4 @@
-word="madam"
+word=input("enter the string : ")
 if word==word[::-1]:
    print("palindrome")
-else:
-   print("not a palindrome")
+
